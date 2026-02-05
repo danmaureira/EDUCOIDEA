@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Educación Continua IDEA 2026 - Conectando el conocimiento</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #00808F;
+            --primary-dark: #005f6b;
+            --bg-light: #f8fafc;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-light);
+            color: #1e293b;
+            scroll-behavior: smooth;
+        }
+
+        .bg-petrol { background-color: var(--primary-color); }
+        .text-petrol { color: var(--primary-color); }
+        .border-petrol { border-color: var(--primary-color); }
+
+        .card-shadow {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+            transition: all 0.3s ease;
+        }
+        
+        .card-shadow:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.08);
+        }
+
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+
+        .accordion-content.active {
+            max-height: 500px;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, #00808F 0%, #005f6b 100%);
+        }
+
+        .btn-hover {
+            transition: all 0.3s ease;
+        }
+
+        .btn-hover:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+
+        @media (max-width: 640px) {
+            .hero-title { font-size: 1.85rem; }
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header -->
+    <header class="bg-white border-b border-gray-100 sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="w-10 h-10 bg-petrol rounded flex items-center justify-center text-white font-bold">I</div>
+                <div>
+                    <h1 class="font-bold text-lg leading-none text-petrol uppercase">IDEA</h1>
+                    <p class="text-[10px] uppercase tracking-widest text-gray-400">Educación Continua</p>
+                </div>
+            </div>
+            <p class="hidden md:block text-sm italic text-gray-400 font-light">
+                "Conectando el conocimiento con la sociedad"
+            </p>
+            <a href="https://idea.usach.cl" target="_blank" class="text-xs font-semibold text-gray-400 hover:text-petrol transition-colors">IDEA.USACH.CL</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white py-16 md:py-24 relative overflow-hidden">
+        <div class="container mx-auto px-4 text-center relative z-10">
+            <span class="inline-block px-3 py-1 bg-white/10 rounded-full text-[10px] font-bold uppercase tracking-widest mb-4 border border-white/20">Admisión Ciclo 2026</span>
+            <h2 class="hero-title text-3xl md:text-5xl font-bold mb-6 leading-tight">Excelencia académica <br class="hidden md:block"> con vocación pública</h2>
+            <p class="text-lg opacity-80 mb-10 max-w-2xl mx-auto font-light">Diplomados del Instituto de Estudios Avanzados orientados al impacto social y cultural.</p>
+            
+            <!-- Fechas Clave Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
+                <div class="bg-white/5 backdrop-blur-sm p-4 rounded-xl border border-white/10">
+                    <p class="text-[10px] uppercase opacity-60 mb-1 tracking-tighter">Dcto. Anticipado</p>
+                    <p class="text-lg font-bold">10 Mar 2026</p>
+                </div>
+                <div class="bg-white/5 backdrop-blur-sm p-4 rounded-xl border border-white/10">
+                    <p class="text-[10px] uppercase opacity-60 mb-1 tracking-tighter">Cierre Postulación</p>
+                    <p class="text-lg font-bold">16 Mar 2026</p>
+                </div>
+                <div class="bg-white/5 backdrop-blur-sm p-4 rounded-xl border border-white/10">
+                    <p class="text-[10px] uppercase opacity-60 mb-1 tracking-tighter">Últimas Vacantes</p>
+                    <p class="text-lg font-bold text-yellow-300">31 Mar 2026</p>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm p-4 rounded-xl border border-white/20">
+                    <p class="text-[10px] uppercase opacity-60 mb-1 tracking-tighter">Inicio Clases</p>
+                    <p class="text-lg font-bold">18 Abr 2026</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programas -->
+    <section class="py-16 container mx-auto px-4" id="programas">
+        <div class="text-center mb-16">
+            <h3 class="text-2xl font-bold text-gray-800 uppercase tracking-tight">Diplomados Ciclo 2026</h3>
+            <div class="h-1 w-16 bg-petrol mx-auto mt-3 rounded"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Card 1: Diversidad -->
+            <div class="bg-white rounded-2xl p-8 card-shadow flex flex-col justify-between border-t-2 border-gray-100">
+                <div>
+                    <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center mb-6 text-petrol">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    </div>
+                    <span class="text-[10px] font-bold text-petrol bg-blue-50 px-2 py-1 rounded uppercase tracking-widest mb-4 inline-block">Online</span>
+                    <h4 class="text-xl font-bold text-gray-800 mb-4 leading-tight">Diversidad e Inclusión en Ed. Superior</h4>
+                    <p class="text-gray-500 text-sm mb-8 leading-relaxed">Gestión de la diversidad y políticas de inclusión en entornos académicos institucionales con clases sincrónicas.</p>
+                </div>
+                <button onclick="window.open('https://educacioncontinua.usach.cl/oferta-academica/diplomado-diversidad-e-inclusion-en-educacion-superior?plan=738', '_blank')" class="w-full py-3 bg-gray-50 text-petrol font-bold rounded-xl hover:bg-petrol hover:text-white transition-all text-[10px] uppercase tracking-widest">Ver Información</button>
+            </div>
+
+            <!-- Card 2: Patrimonio -->
+            <div class="bg-white rounded-2xl p-8 card-shadow flex flex-col justify-between border-t-2 border-gray-100">
+                <div>
+                    <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center mb-6 text-petrol">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                    </div>
+                    <span class="text-[10px] font-bold text-petrol bg-blue-50 px-2 py-1 rounded uppercase tracking-widest mb-4 inline-block">Online</span>
+                    <h4 class="text-xl font-bold text-gray-800 mb-4 leading-tight">Patrimonio Cultural y Desarrollo</h4>
+                    <p class="text-gray-500 text-sm mb-8 leading-relaxed">Preservación, gestión y puesta en valor de la herencia cultural en contextos globales sincrónicos.</p>
+                </div>
+                <button onclick="window.open('https://educacioncontinua.usach.cl/oferta-academica/diplomado-patrimonio-cultural-ciudadania-y-desarrollo-local?plan=685', '_blank')" class="w-full py-3 bg-gray-50 text-petrol font-bold rounded-xl hover:bg-petrol hover:text-white transition-all text-[10px] uppercase tracking-widest">Ver Información</button>
+            </div>
+
+            <!-- Card 3: Pueblos Indigenas -->
+            <div class="bg-white rounded-2xl p-8 card-shadow flex flex-col justify-between border-t-2 border-gray-100">
+                <div>
+                    <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center mb-6 text-petrol">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 002 2h.272M14 3.935V5.5A2.5 2.5 0 0111.5 8h-.5a2 2 0 00-2 2 2 2 0 00-2 2h-.272M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <span class="text-[10px] font-bold text-petrol bg-blue-50 px-2 py-1 rounded uppercase tracking-widest mb-4 inline-block">Online</span>
+                    <h4 class="text-xl font-bold text-gray-800 mb-4 leading-tight">Pueblos Indígenas en Chile y A.L.</h4>
+                    <p class="text-gray-500 text-sm mb-8 leading-relaxed">Estudio interdisciplinario de derechos, historia y cosmovisiones originarias con sesiones en vivo.</p>
+                </div>
+                <button onclick="window.open('https://educacioncontinua.usach.cl/oferta-academica/diplomado-pueblos-indigenas-en-chile-y-america-latina?plan=688', '_blank')" class="w-full py-3 bg-gray-50 text-petrol font-bold rounded-xl hover:bg-petrol hover:text-white transition-all text-[10px] uppercase tracking-widest">Ver Información</button>
+            </div>
+
+            <!-- Card 4: Museos -->
+            <div class="bg-white rounded-2xl p-8 card-shadow flex flex-col justify-between border-t-2 border-gray-100">
+                <div>
+                    <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center mb-6 text-petrol">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 14v3m4-3v3m4-3v3M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4V10z"></path></svg>
+                    </div>
+                    <span class="text-[10px] font-bold text-petrol bg-blue-50 px-2 py-1 rounded uppercase tracking-widest mb-4 inline-block">Online</span>
+                    <h4 class="text-xl font-bold text-gray-800 mb-4 leading-tight">Museos y Museología</h4>
+                    <p class="text-gray-500 text-sm mb-8 leading-relaxed">Nuevos enfoques para la educación, pensamiento crítico y transformación social sincrónica.</p>
+                </div>
+                <button onclick="window.open('https://educacioncontinua.usach.cl/oferta-academica/diplomado-museos-y-museologia-nuevos-enfoques-para-la-educacion-el-pensamiento-critico-y-la-transformacion-social?plan=686', '_blank')" class="w-full py-3 bg-gray-50 text-petrol font-bold rounded-xl hover:bg-petrol hover:text-white transition-all text-[10px] uppercase tracking-widest">Ver Información</button>
+            </div>
+
+            <!-- Card 5: Literatura -->
+            <div class="bg-white rounded-2xl p-8 card-shadow flex flex-col justify-between border-t-2 border-gray-100">
+                <div>
+                    <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center mb-6 text-petrol">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                    </div>
+                    <span class="text-[10px] font-bold text-petrol bg-blue-50 px-2 py-1 rounded uppercase tracking-widest mb-4 inline-block">Online</span>
+                    <h4 class="text-xl font-bold text-gray-800 mb-4 leading-tight">Literatura Infantil y Juvenil</h4>
+                    <p class="text-gray-500 text-sm mb-8 leading-relaxed">Teoría, creación y edición para el fomento lector en nuevas generaciones (Clases en vivo).</p>
+                </div>
+                <button onclick="window.open('https://educacioncontinua.usach.cl/oferta-academica/diplomado-literatura-infantil-y-juvenil-teoria-creacion-y-edicion?plan=730', '_blank')" class="w-full py-3 bg-gray-50 text-petrol font-bold rounded-xl hover:bg-petrol hover:text-white transition-all text-[10px] uppercase tracking-widest">Ver Información</button>
+            </div>
+
+            <!-- Card 6: Bibliotecas -->
+            <div class="bg-white rounded-2xl p-8 card-shadow flex flex-col justify-between border-t-2 border-gray-100">
+                <div>
+                    <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center mb-6 text-petrol">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M8 7v8a2 2 0 002 2h6M8 7V5a2 2 0 012-2h4.586a1 1 0 01.707.293l4.414 4.414a1 1 0 01.293.707V15a2 2 0 01-2 2h-2M8 7H6a2 2 0 00-2 2v10a2 2 0 002 2h8a2 2 0 002-2v-2"></path></svg>
+                    </div>
+                    <span class="text-[10px] font-bold text-amber-600 bg-amber-50 px-2 py-1 rounded uppercase tracking-widest mb-4 inline-block">Semipresencial</span>
+                    <h4 class="text-xl font-bold text-gray-800 mb-4 leading-tight">Gestión de Bibliotecas Públicas</h4>
+                    <p class="text-gray-500 text-sm mb-8 leading-relaxed">Gestión estratégica y vinculación social para el fortalecimiento de bibliotecas como espacios de encuentro y cultura.</p>
+                </div>
+                <button onclick="window.open('https://educacioncontinua.usach.cl/oferta-academica/diplomado-formacion-gestion-y-vinculacion-en-bibliotecas?plan=963', '_blank')" class="w-full py-3 bg-gray-50 text-petrol font-bold rounded-xl hover:bg-petrol hover:text-white transition-all text-[10px] uppercase tracking-widest">Ver Información</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Valores y Requisitos -->
+    <section class="bg-gray-50 py-16">
+        <div class="container mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-12">
+            
+            <!-- Valores -->
+            <div>
+                <h3 class="text-xl font-bold text-gray-800 mb-8 uppercase tracking-widest flex items-center">
+                    <span class="w-2 h-6 bg-petrol mr-3 rounded-full"></span>
+                    Aranceles 2026
+                </h3>
+                <div class="bg-white p-8 rounded-3xl card-shadow border border-gray-100">
+                    <div class="flex justify-between items-end pb-6 border-b border-gray-50 mb-6">
+                        <div>
+                            <p class="text-[10px] text-gray-400 uppercase font-bold tracking-widest mb-1">Arancel Programa</p>
+                            <p class="text-3xl font-bold text-gray-800">$950.000</p>
+                        </div>
+                        <div class="text-right">
+                            <p class="text-[10px] text-gray-400 uppercase font-bold tracking-widest mb-1">Inscripción</p>
+                            <p class="text-xl font-bold text-petrol">$109.000</p>
+                        </div>
+                    </div>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex justify-between text-sm items-center">
+                            <span class="text-gray-600 font-medium italic">Matrícula Anticipada (10-03)</span>
+                            <span class="bg-green-50 text-green-700 px-3 py-1 rounded-full font-bold text-xs">15% Dcto.</span>
+                        </li>
+                        <li class="flex justify-between text-sm items-center">
+                            <span class="text-gray-600 font-medium">Exalumnos Universidad</span>
+                            <span class="bg-green-50 text-green-700 px-3 py-1 rounded-full font-bold text-xs">20% Dcto.</span>
+                        </li>
+                        <li class="flex justify-between text-sm items-center">
+                            <span class="text-gray-600 font-medium">Convenio Institucional</span>
+                            <span class="bg-green-50 text-green-700 px-3 py-1 rounded-full font-bold text-xs">25% Dcto.</span>
+                        </li>
+                        <li class="flex justify-between text-sm items-center">
+                            <span class="text-gray-600 font-medium">Funcionarios Públicos</span>
+                            <span class="bg-green-50 text-green-700 px-3 py-1 rounded-full font-bold text-xs">50% Dcto.</span>
+                        </li>
+                    </ul>
+
+                    <div class="flex flex-wrap gap-2 pt-6 border-t border-gray-50">
+                        <span class="text-[9px] font-bold text-gray-400 uppercase tracking-widest w-full mb-2">Medios de Pago:</span>
+                        <span class="px-2 py-1 bg-gray-50 text-gray-500 rounded text-[9px] font-bold border border-gray-100 uppercase">Tarjetas</span>
+                        <span class="px-2 py-1 bg-gray-50 text-gray-500 rounded text-[9px] font-bold border border-gray-100 uppercase">Pagaré 7 cuotas</span>
+                        <span class="px-2 py-1 bg-gray-50 text-gray-500 rounded text-[9px] font-bold border border-gray-100 uppercase">Transferencia</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Requisitos -->
+            <div>
+                <h3 class="text-xl font-bold text-gray-800 mb-8 uppercase tracking-widest flex items-center">
+                    <span class="w-2 h-6 bg-petrol mr-3 rounded-full"></span>
+                    Requisitos de Ingreso
+                </h3>
+                
+                <div class="space-y-4">
+                    <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+                        <button onclick="toggleAccordion('acc1')" class="w-full px-6 py-5 text-left flex justify-between items-center hover:bg-gray-50">
+                            <span class="font-bold text-gray-700 text-xs uppercase tracking-widest">Currículum Vitae (CV)</span>
+                            <svg id="icon-acc1" class="w-4 h-4 text-gray-400 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div id="acc1" class="accordion-content px-6 bg-white">
+                            <div class="py-4 text-xs text-gray-500 leading-relaxed border-t border-gray-50">
+                                Copia actualizada de su trayectoria académica y laboral en formato PDF.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden">
+                        <button onclick="toggleAccordion('acc2')" class="w-full px-6 py-5 text-left flex justify-between items-center hover:bg-gray-50">
+                            <span class="font-bold text-gray-700 text-xs uppercase tracking-widest">Certificado de Título</span>
+                            <svg id="icon-acc2" class="w-4 h-4 text-gray-400 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div id="acc2" class="accordion-content px-6 bg-white">
+                            <div class="py-4 text-xs text-gray-500 leading-relaxed border-t border-gray-50">
+                                Copia digital de título profesional o licenciatura otorgado por institución reconocida.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-6 bg-blue-50/50 rounded-2xl border border-blue-100 flex items-start space-x-4">
+                        <svg class="w-5 h-5 text-petrol mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <p class="text-[11px] text-petrol leading-relaxed">
+                            <strong>Aviso:</strong> No se requiere carta de motivación adjunta. Sus motivos de interés se consultarán brevemente de forma directa en el formulario de inscripción.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="py-24 bg-white text-center px-4">
+        <div class="max-w-2xl mx-auto">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 uppercase tracking-tight">Postulaciones Abiertas 2026</h2>
+            <p class="text-gray-500 mb-12 font-light">Acceda a formación de alto nivel en el Instituto de Estudios Avanzados.</p>
+            <a href="https://forms.office.com/pages/responsepage.aspx?id=0y6r-rYNVU6X8ulWp0lVh-b0AZkb1nlJhIvs_CZsGw1UMDlIVkFOOFdTTUhHUlMwMEhHOFVaN0lOMS4u&route=shorturl" 
+               target="_blank"
+               class="inline-block bg-petrol text-white px-10 py-5 rounded-2xl font-bold text-xs uppercase tracking-widest btn-hover shadow-2xl shadow-cyan-900/20">
+                Postula Aquí / Solicita Información
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center text-center md:text-left">
+                <div class="mb-8 md:mb-0">
+                    <h5 class="font-bold text-sm uppercase tracking-widest mb-3 text-petrol">IDEA Educación Continua</h5>
+                    <p class="text-gray-500 text-xs italic">Instituto de Estudios Avanzados</p>
+                    <p class="text-gray-600 text-[10px] mt-2 tracking-wide uppercase">Universidad de Santiago de Chile</p>
+                </div>
+                <div class="flex flex-col md:items-end space-y-4">
+                    <div class="flex space-x-6">
+                        <a href="https://idea.usach.cl" target="_blank" class="text-gray-400 hover:text-white transition-colors text-[10px] font-bold uppercase tracking-widest">IDEA.USACH.CL</a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors text-[10px] font-bold uppercase tracking-widest">Contacto</a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-10 pt-10 text-center text-[9px] text-gray-600 uppercase tracking-[0.2em]">
+                &copy; 2026 Instituto de Estudios Avanzados. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón Flotante Mobile -->
+    <div class="md:hidden fixed bottom-6 left-0 right-0 px-6 z-50">
+        <a href="https://forms.office.com/pages/responsepage.aspx?id=0y6r-rYNVU6X8ulWp0lVh-b0AZkb1nlJhIvs_CZsGw1UMDlIVkFOOFdTTUhHUlMwMEhHOFVaN0lOMS4u&route=shorturl" 
+           target="_blank"
+           class="flex items-center justify-center w-full bg-petrol text-white py-4 rounded-full font-bold shadow-2xl uppercase tracking-[0.15em] text-[10px] border-2 border-white/10">
+           Postular Ciclo 2026
+        </a>
+    </div>
+
+    <script>
+        function toggleAccordion(id) {
+            const content = document.getElementById(id);
+            const icon = document.getElementById('icon-' + id);
+            content.classList.toggle('active');
+            icon.style.transform = content.classList.contains('active') ? 'rotate(180deg)' : 'rotate(0deg)';
+        }
+
+        // Animación suave de entrada
+        document.addEventListener('DOMContentLoaded', () => {
+            const cards = document.querySelectorAll('.card-shadow');
+            cards.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(15px)';
+                card.style.transition = `all 0.5s ease-out ${index * 0.1}s`;
+                setTimeout(() => {
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }, 100);
+            });
+        });
+    </script>
+</body>
+</html>
